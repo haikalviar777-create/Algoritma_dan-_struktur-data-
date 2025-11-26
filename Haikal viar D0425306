@@ -1,0 +1,27 @@
+# ================================
+# Perbedaan List dan Tuple di Python
+# ================================
+
+# LIST (mutable)
+my_list = [1, 2, 3]
+print("List awal:", my_list)
+
+# List bisa diubah
+my_list[0] = 10
+my_list.append(4)
+print("List setelah diubah:", my_list)
+
+
+# TUPLE (immutable)
+my_tuple = (1, 2, 3)
+print("\nTuple awal:", my_tuple)
+
+# Tuple tidak bisa diubah
+try:
+    my_tuple[0] = 10
+except TypeError:
+    print("Error: Tuple tidak bisa diubah (immutable).")
+
+# Cara "mengubah" tuple adalah membuat tuple baru
+new_tuple = my_tuple + (4,)
+print("Tuple setelah ditambah elemen (membuat tuple baru):", new_tuple)
